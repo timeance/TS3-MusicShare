@@ -1,0 +1,8 @@
+/.agy-staff/
+/.vs/
+/.build/
+/Bot/bin/
+/Bot/obj/
+*.ts3_plugin
+*.identity
+*.user
