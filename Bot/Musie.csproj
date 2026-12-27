@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net7.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UseAppHost>false</UseAppHost>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+    <RollForward>LatestMajor</RollForward>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Splamy.TSLib" Version="1.0.1"/>
+    <PackageReference Include="Concentus" Version="1.1.7"/>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3"/>
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="7.0.1"/>
+  </ItemGroup>
+</Project>
